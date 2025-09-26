@@ -14,7 +14,7 @@
 
 public class SwitchStatementPractice {
     public static void main(String[] args) {
-        System.out.println("=== SWITCH STATEMENT EXERCISES ===\\n");
+        System.out.println("=== SWITCH STATEMENT EXERCISES ===\n");
 
         // TODO 1: Day of Week
         // Write a switch statement for day numbers (1-7):
@@ -23,6 +23,31 @@ public class SwitchStatementPractice {
         // default: "Invalid day"
         int dayNumber = 3;
         // Your code here:
+        switch (dayNumber) {
+            case 1:
+                System.out.println("Monday");
+                break;
+            case 2:
+                System.out.println("Tuesday");
+                break;
+            case 3:
+                System.out.println("Wednesday");
+                break;
+            case 4:
+                System.out.println("Thursday");
+                break;
+            case 5:
+                System.out.println("Friday");
+                break;
+            case 6:
+                System.out.println("Saturday");
+                break;
+            case 7:
+                System.out.println("Sunday");
+                break;
+            default:
+                System.out.println("Invalid day");
+        }
 
 
         // TODO 2: Grade to GPA
@@ -32,6 +57,25 @@ public class SwitchStatementPractice {
         // default: "Invalid grade"
         char letterGrade = 'B';
         // Your code here:
+        switch (letterGrade) {
+            case 'A':
+                System.out.println("4.0 GPA");
+                break;
+            case 'B':
+                System.out.println("3.0 GPA");
+                break;
+            case 'C':
+                System.out.println("2.0 GPA");
+                break;
+            case 'D':
+                System.out.println("1.0 GPA");
+                break;
+            case 'F':
+                System.out.println("0.0 GPA");
+                break;
+            default:
+                System.out.println("Invalid grade");
+        }
 
 
         // TODO 3: Month Days
@@ -42,6 +86,28 @@ public class SwitchStatementPractice {
         // default: "Invalid month"
         int month = 4;
         // Your code here:
+        switch (month) {
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                System.out.println("31 days");
+                break;
+            case 4:
+            case 6:
+            case 9:
+            case 11:
+                System.out.println("30 days");
+                break;
+            case 2:
+                System.out.println("28 or 29 days");
+                break;
+            default:
+                System.out.println("Invalid month");
+        }
 
 
         // TODO 4: Traffic Light Action
@@ -52,6 +118,19 @@ public class SwitchStatementPractice {
         // default: "Invalid signal"
         String trafficLight = "yellow";
         // Your code here:
+        switch (trafficLight.toLowerCase()) {
+            case "red":
+                System.out.println("Stop and wait");
+                break;
+            case "yellow":
+                System.out.println("Prepare to stop");
+                break;
+            case "green":
+                System.out.println("Go safely");
+                break;
+            default:
+                System.out.println("Invalid signal");
+        }
 
 
         // TODO 5: Calculator Operations
@@ -63,6 +142,22 @@ public class SwitchStatementPractice {
         // default: "Unknown operation"
         char operation = '*';
         // Your code here:
+        switch (operation) {
+            case '+':
+                System.out.println("Addition operation");
+                break;
+            case '-':
+                System.out.println("Subtraction operation");
+                break;
+            case '*':
+                System.out.println("Multiplication operation");
+                break;
+            case '/':
+                System.out.println("Division operation");
+                break;
+            default:
+                System.out.println("Unknown operation");
+        }
 
 
         // TODO 6: Season by Month
@@ -74,6 +169,30 @@ public class SwitchStatementPractice {
         // default: "Invalid month"
         int seasonMonth = 7;
         // Your code here:
+        switch (seasonMonth) {
+            case 12:
+            case 1:
+            case 2:
+                System.out.println("Winter");
+                break;
+            case 3:
+            case 4:
+            case 5:
+                System.out.println("Spring");
+                break;
+            case 6:
+            case 7:
+            case 8:
+                System.out.println("Summer");
+                break;
+            case 9:
+            case 10:
+            case 11:
+                System.out.println("Fall");
+                break;
+            default:
+                System.out.println("Invalid month");
+        }
 
 
         // TODO 7: Exam Grade Range
@@ -85,6 +204,23 @@ public class SwitchStatementPractice {
         // default: "Needs improvement"
         int examScore = 85; // Hint: use examScore/10 in switch
         // Your code here:
+        switch (examScore / 10) {
+            case 10: // for 100
+            case 9:
+                System.out.println("Excellent");
+                break;
+            case 8:
+                System.out.println("Very good");
+                break;
+            case 7:
+                System.out.println("Good");
+                break;
+            case 6:
+                System.out.println("Satisfactory");
+                break;
+            default:
+                System.out.println("Needs improvement");
+        }
 
 
         // TODO 8: Browser Type
@@ -96,7 +232,22 @@ public class SwitchStatementPractice {
         // default: "Unknown browser"
         String browser = "chrome";
         // Your code here:
-
+        switch (browser.toLowerCase()) {
+            case "chrome":
+                System.out.println("Google Chrome browser");
+                break;
+            case "firefox":
+                System.out.println("Mozilla Firefox browser");
+                break;
+            case "safari":
+                System.out.println("Apple Safari browser");
+                break;
+            case "edge":
+                System.out.println("Microsoft Edge browser");
+                break;
+            default:
+                System.out.println("Unknown browser");
+        }
 
         // TODO 9: Priority Level
         // Write a switch statement for priority numbers:
@@ -107,6 +258,22 @@ public class SwitchStatementPractice {
         // default: "Invalid priority"
         int priority = 2;
         // Your code here:
+        switch (priority) {
+            case 1:
+                System.out.println("Critical priority");
+                break;
+            case 2:
+                System.out.println("High priority");
+                break;
+            case 3:
+                System.out.println("Medium priority");
+                break;
+            case 4:
+                System.out.println("Low priority");
+                break;
+            default:
+                System.out.println("Invalid priority");
+        }
 
 
         // TODO 10: File Extension
@@ -117,7 +284,25 @@ public class SwitchStatementPractice {
         // default: "Unknown file type"
         String fileExtension = "png";
         // Your code here:
-
+        switch (fileExtension.toLowerCase()) {
+            case "jpg":
+            case "png":
+            case "gif":
+                System.out.println("Image file");
+                break;
+            case "mp4":
+            case "avi":
+            case "mkv":
+                System.out.println("Video file");
+                break;
+            case "txt":
+            case "doc":
+            case "pdf":
+                System.out.println("Document file");
+                break;
+            default:
+                System.out.println("Unknown file type");
+        }
     }
 }
 

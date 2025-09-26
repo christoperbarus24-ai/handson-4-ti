@@ -14,13 +14,18 @@
 
 public class JumpStatementsPractice {
     public static void main(String[] args) {
-        System.out.println("=== JUMP STATEMENTS EXERCISES ===\\n");
+        System.out.println("=== JUMP STATEMENTS EXERCISES ===\n");
 
         // TODO 1: Break on Condition
         // Write a for loop from 1 to 20, but break when number equals 8
         System.out.println("TODO 1: Break when number equals 8");
         // Your code here:
-
+        for (int i = 1; i <= 20; i++) {
+            if (i == 8) {
+                break; // keluar loop saat i == 8
+            }
+            System.out.print(i + " ");
+        }
 
         System.out.println();
 
@@ -28,7 +33,12 @@ public class JumpStatementsPractice {
         // Write a for loop from 1 to 10, but continue (skip) even numbers
         System.out.println("TODO 2: Skip even numbers (print only odd)");
         // Your code here:
-
+        for (int i = 1; i <= 10; i++) {
+            if (i % 2 == 0) {
+                continue; // skip angka genap
+            }
+            System.out.print(i + " ");
+        }
 
         System.out.println();
 
@@ -37,7 +47,12 @@ public class JumpStatementsPractice {
         System.out.println("TODO 3: Find first negative number");
         int[] numbers = {5, 8, 12, -3, 7, -1, 9};
         // Your code here:
-
+        for (int num : numbers) {
+            if (num < 0) {
+                System.out.println("First negative number found: " + num);
+                break; // keluar loop setelah ketemu negatif pertama
+            }
+        }
 
         System.out.println();
 
@@ -45,7 +60,12 @@ public class JumpStatementsPractice {
         // Write a for loop from 1 to 15, skip numbers divisible by 3
         System.out.println("TODO 4: Skip multiples of 3");
         // Your code here:
-
+        for (int i = 1; i <= 15; i++) {
+            if (i % 3 == 0) {
+                continue;
+            }
+            System.out.print(i + " ");
+        }
 
         System.out.println();
 
@@ -55,7 +75,12 @@ public class JumpStatementsPractice {
         int[] values = {10, 15, 8, 12, 20, 7, 5};
         int sum = 0;
         // Your code here:
-
+        for (int val : values) {
+            sum += val;
+            if (sum >= 50) {
+                break; // keluar loop saat sum >= 50
+            }
+        }
 
         System.out.println("Final sum: " + sum);
         System.out.println();
@@ -65,7 +90,13 @@ public class JumpStatementsPractice {
         System.out.println("TODO 6: Print only consonants from 'programming'");
         String word = "programming";
         // Your code here:
-
+        for (int i = 0; i < word.length(); i++) {
+            char c = word.charAt(i);
+            if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {
+                continue; // skip huruf vokal
+            }
+            System.out.print(c);
+        }
 
         System.out.println();
 
@@ -74,7 +105,19 @@ public class JumpStatementsPractice {
         System.out.println("TODO 7: Find first pair where i*j > 15");
         boolean found = false;
         // Your code here:
-
+        outerLoop:
+        for (int i = 1; i <= 10; i++) {
+            for (int j = 1; j <= 10; j++) {
+                if (i * j > 15) {
+                    System.out.println("First pair where i*j > 15: (" + i + ", " + j + ")");
+                    found = true;
+                    break outerLoop;
+                }
+            }
+        }
+        if (!found) {
+            System.out.println("No such pair found");
+        }
 
         System.out.println();
 
@@ -83,7 +126,12 @@ public class JumpStatementsPractice {
         System.out.println("TODO 8: Print only long strings (length >= 5)");
         String[] words = {"Hi", "Hello", "Java", "Programming", "Code", "Loop"};
         // Your code here:
-
+        for (String w : words) {
+            if (w.length() < 5) {
+                continue; // skip string pendek
+            }
+            System.out.println(w);
+        }
 
         System.out.println();
 
@@ -93,11 +141,16 @@ public class JumpStatementsPractice {
         String[] languages = {"Python", "C++", "Java", "JavaScript", "Go"};
         int index = -1;
         // Your code here:
-
-
+        for (int i = 0; i < languages.length; i++) {
+            if (languages[i].equals("Java")) {
+                index = i;
+                break;
+            }
+        }
         if (index != -1) {
             System.out.println("Found 'Java' at index: " + index);
         }
+
         System.out.println();
 
         // TODO 10: Skip Zero Values
@@ -107,7 +160,13 @@ public class JumpStatementsPractice {
         int total = 0;
         int count = 0;
         // Your code here:
-
+        for (int score : scores) {
+            if (score == 0) {
+                continue; // skip nilai nol
+            }
+            total += score;
+            count++;
+        }
 
         double average = (count > 0) ? (double) total / count : 0;
         System.out.println("Average (excluding zeros): " + average);
@@ -117,7 +176,15 @@ public class JumpStatementsPractice {
         // Write nested loops with labeled break to exit outer loop
         System.out.println("TODO 11: Labeled break example");
         // Your code here:
-
+        outerLoop:
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 1; j <= 5; j++) {
+                System.out.println("i = " + i + ", j = " + j);
+                if (i + j > 6) {
+                    break outerLoop; // keluar langsung dari outerLoop
+                }
+            }
+        }
 
         System.out.println();
 
@@ -125,8 +192,12 @@ public class JumpStatementsPractice {
         // Write a loop to print numbers 1-20, but skip numbers divisible by both 2 and 3
         System.out.println("TODO 12: Skip numbers divisible by both 2 and 3");
         // Your code here:
-
-
+        for (int i = 1; i <= 20; i++) {
+            if (i % 2 == 0 && i % 3 == 0) {
+                continue; // skip kelipatan 6 (2 dan 3)
+            }
+            System.out.print(i + " ");
+        }
         System.out.println();
 
         // TODO 13: Early Termination
@@ -135,7 +206,14 @@ public class JumpStatementsPractice {
         System.out.println("TODO 13: Process until 'quit' command");
         String[] commands = {"start", "continue", "process", "quit", "end"};
         // Your code here:
-
+        int idx = 0;
+        while (idx < commands.length) {
+            if (commands[idx].equals("quit")) {
+                break; // keluar loop saat "quit"
+            }
+            System.out.println("Processing: " + commands[idx]);
+            idx++;
+        }
 
         System.out.println();
 
@@ -146,10 +224,18 @@ public class JumpStatementsPractice {
         // - Print remaining numbers
         System.out.println("TODO 14: Complex skip and break logic");
         // Your code here:
-
+        for (int i = 1; i <= 30; i++) {
+            if (i > 25) {
+                break; // berhenti jika i > 25
+            }
+            if (i % 5 == 0) {
+                continue; // skip kelipatan 5
+            }
+            System.out.print(i + " ");
+        }
+        System.out.println();
     }
 }
-
 /**
  * SYNTAX REMINDER:
  * ===============

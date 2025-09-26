@@ -14,14 +14,17 @@
 
 public class WhileLoopPractice {
     public static void main(String[] args) {
-        System.out.println("=== WHILE LOOP EXERCISES ===\\n");
+        System.out.println("=== WHILE LOOP EXERCISES ===\n");
 
         // TODO 1: Count from 1 to 10
         // Write a while loop to print numbers 1 to 10
         System.out.println("TODO 1: Count 1 to 10");
         int count = 1;
         // Your code here:
-
+        while (count <= 10) {
+            System.out.print(count + " ");
+            count++;
+        }
 
         System.out.println();
 
@@ -30,7 +33,10 @@ public class WhileLoopPractice {
         System.out.println("TODO 2: Count down 10 to 1");
         int countdown = 10;
         // Your code here:
-
+        while (countdown >= 1) {
+            System.out.print(countdown + " ");
+            countdown--;
+        }
 
         System.out.println();
 
@@ -39,7 +45,10 @@ public class WhileLoopPractice {
         System.out.println("TODO 3: Even numbers 2 to 20");
         int evenNum = 2;
         // Your code here:
-
+        while (evenNum <= 20) {
+            System.out.print(evenNum + " ");
+            evenNum += 2;
+        }
 
         System.out.println();
 
@@ -49,7 +58,10 @@ public class WhileLoopPractice {
         int i = 1;
         int sum = 0;
         // Your code here:
-
+        while (i <= 100) {
+            sum += i;
+            i++;
+        }
 
         System.out.println("Sum: " + sum);
         System.out.println();
@@ -61,7 +73,10 @@ public class WhileLoopPractice {
         int factorial = 1;
         int counter = 1;
         // Your code here:
-
+        while (counter <= n) {
+            factorial *= counter;
+            counter++;
+        }
 
         System.out.println("5! = " + factorial);
         System.out.println();
@@ -71,7 +86,13 @@ public class WhileLoopPractice {
         System.out.println("TODO 6: First multiple of 3 and 7");
         int number = 1;
         // Your code here:
-
+        while (true) {
+            if (number % 3 == 0 && number % 7 == 0) {
+                System.out.println("First number divisible by 3 and 7: " + number);
+                break;
+            }
+            number++;
+        }
 
         System.out.println();
 
@@ -82,7 +103,13 @@ public class WhileLoopPractice {
         int index = 0;
         int vowelCount = 0;
         // Your code here:
-
+        while (index < text.length()) {
+            char ch = text.charAt(index);
+            if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+                vowelCount++;
+            }
+            index++;
+        }
 
         System.out.println("Vowel count: " + vowelCount);
         System.out.println();
@@ -95,7 +122,10 @@ public class WhileLoopPractice {
         int result = 1;
         int exp = 0;
         // Your code here:
-
+        while (exp < exponent) {
+            result *= base;
+            exp++;
+        }
 
         System.out.println("2^8 = " + result);
         System.out.println();
@@ -106,7 +136,10 @@ public class WhileLoopPractice {
         int num = 12345;
         int digitSum = 0;
         // Your code here:
-
+        while (num > 0) {
+            digitSum += num % 10;
+            num /= 10;
+        }
 
         System.out.println("Sum of digits: " + digitSum);
         System.out.println();
@@ -119,7 +152,10 @@ public class WhileLoopPractice {
         int guess = 1;
         int attempts = 0;
         // Your code here:
-
+        while (guess != target) {
+            guess++;
+            attempts++;
+        }
 
         System.out.println("Found " + target + " in " + attempts + " attempts");
 
